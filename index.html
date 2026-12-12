@@ -2,13 +2,177 @@
 <html lang="en">
 <head>
 	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="google-adsense-account" content="ca-pub-3758539088393821">
-	<title>EMPIRES</title>
-	<link rel="canonical" href="https://empires.rscott.dev/">
-	<meta http-equiv="refresh" content="0; url=https://empires.rscott.dev/">
-	<script>location.replace('https://empires.rscott.dev/' + location.search + location.hash);</script>
+	<title>Remy Scott</title>
+	<meta name="description" content="Remy Scott's projects: Combantics, a physics combat game, and Empires, a turn-based strategy game. Both free in the browser.">
+	<link rel="canonical" href="https://rscott.dev/">
+	<meta name="color-scheme" content="light dark">
+	<style>
+		:root {
+			--bg: #f4f1ea;
+			--ink: #26241f;
+			--muted: #736e63;
+			--rule: #dcd6c8;
+			--accent: #3f6b5c;
+			--hover: #ebe6da;
+		}
+		@media (prefers-color-scheme: dark) {
+			:root {
+				--bg: #171a19;
+				--ink: #e3e0d8;
+				--muted: #8f8c83;
+				--rule: #2c302e;
+				--accent: #8fbfae;
+				--hover: #1e2221;
+			}
+		}
+
+		* { box-sizing: border-box; }
+
+		html { -webkit-text-size-adjust: 100%; }
+
+		body {
+			margin: 0;
+			min-height: 100vh;
+			min-height: 100svh;
+			display: flex;
+			flex-direction: column;
+			background: var(--bg);
+			color: var(--ink);
+			font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+			font-size: 1.125rem;
+			line-height: 1.6;
+		}
+
+		main, footer {
+			width: 100%;
+			max-width: 38rem;
+			margin: 0 auto;
+			padding: 0 1.5rem;
+		}
+
+		main {
+			flex: 1;
+			padding-top: clamp(4rem, 18vh, 10rem);
+		}
+
+		h1 {
+			margin: 0;
+			font-size: clamp(2rem, 6vw, 2.75rem);
+			font-weight: 400;
+			letter-spacing: -0.01em;
+			line-height: 1.15;
+		}
+
+		.intro {
+			margin: 0.75rem 0 0;
+			color: var(--muted);
+		}
+
+		h2 {
+			margin: clamp(3rem, 10vh, 5rem) 0 0.75rem;
+			font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+			font-size: 0.75rem;
+			font-weight: 600;
+			letter-spacing: 0.14em;
+			text-transform: uppercase;
+			color: var(--muted);
+		}
+
+		ul {
+			margin: 0;
+			padding: 0;
+			list-style: none;
+			border-top: 1px solid var(--rule);
+		}
+
+		li { border-bottom: 1px solid var(--rule); }
+
+		.project {
+			display: block;
+			margin: 0 -1rem;
+			padding: 1.5rem 1rem;
+			color: inherit;
+			text-decoration: none;
+			border-radius: 6px;
+			transition: background-color 200ms ease;
+		}
+
+		.project:hover { background: var(--hover); }
+
+		.project:focus-visible {
+			outline: 2px solid var(--accent);
+			outline-offset: 2px;
+		}
+
+		.name {
+			display: flex;
+			align-items: baseline;
+			justify-content: space-between;
+			gap: 1rem;
+			font-size: 1.375rem;
+		}
+
+		.arrow {
+			color: var(--accent);
+			transition: transform 200ms ease;
+		}
+
+		.project:hover .arrow { transform: translateX(4px); }
+
+		.about {
+			display: block;
+			margin-top: 0.25rem;
+			color: var(--muted);
+			text-wrap: pretty;
+		}
+
+		.host {
+			display: block;
+			margin-top: 0.6rem;
+			font-family: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace;
+			font-size: 0.8125rem;
+			color: var(--accent);
+		}
+
+		footer {
+			padding-top: 4rem;
+			padding-bottom: 2rem;
+			font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+			font-size: 0.8125rem;
+			color: var(--muted);
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.project, .arrow { transition: none; }
+		}
+	</style>
 </head>
 <body>
-	<p>You probably meant to visit <a href="https://empires.rscott.dev/">empires.rscott.dev</a>.</p>
+	<main>
+		<h1>Remy Scott</h1>
+		<p class="intro">I make games that run in the browser.</p>
+
+		<h2>Projects</h2>
+		<ul>
+			<li>
+				<a class="project" href="https://combantics.rscott.dev/">
+					<span class="name">Combantics <span class="arrow" aria-hidden="true">&rarr;</span></span>
+					<span class="about">Free-for-all physics combat. Build a robot and drop into the arena.</span>
+					<span class="host">combantics.rscott.dev</span>
+				</a>
+			</li>
+			<li>
+				<a class="project" href="https://empires.rscott.dev/">
+					<span class="name">Empires <span class="arrow" aria-hidden="true">&rarr;</span></span>
+					<span class="about">Turn-based strategy with ranked duels and events.</span>
+					<span class="host">empires.rscott.dev</span>
+				</a>
+			</li>
+		</ul>
+	</main>
+
+	<footer>rscott.dev</footer>
 </body>
 </html>
